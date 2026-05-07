@@ -1,0 +1,18 @@
+{
+    "name": "AutoFill.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:8353343d9d7419049ae1baf4d579a0cd"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
